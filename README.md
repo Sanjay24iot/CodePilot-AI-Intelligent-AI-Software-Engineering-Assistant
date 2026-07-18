@@ -1,0 +1,2 @@
+# CodePilot-AI-Intelligent-AI-Software-Engineering-Assistant
+CodePilot AI is an AI-powered developer assistant that helps programmers understand, debug, and improve software projects. It generates documentation, explains code, reviews code quality, detects bugs, creates unit tests, and provides project insights through an intelligent chat interface, making software development faster and more efficient.
